@@ -2,6 +2,8 @@
 
 可在浏览器中游玩的横版跳跃 Demo（Vite + Phaser 3 + TypeScript）。
 
+同仓库另有独立项目 [`hr-portfolio/`](hr-portfolio/)：段明立 HR 求职单页（React + Vite），本地预览见该目录 README。
+
 ## 本地运行
 
 ```bash
