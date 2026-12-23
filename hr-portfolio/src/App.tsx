@@ -278,7 +278,6 @@ export default function App() {
                     </article>
                   </Reveal>
                 ))}
-                <p className="stat-note">数字均来自简历，未做额外包装。</p>
               </div>
             </div>
           </div>
@@ -348,7 +347,6 @@ export default function App() {
                       </div>
                     </dl>
                     <FlowDiagram steps={item.flow} kind={item.flowKind} />
-                    <p className="case-note">{item.note}</p>
                   </article>
                 </Reveal>
               ))}

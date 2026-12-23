@@ -301,8 +301,6 @@ ol {
 
 .hero-card-note,
 .muted,
-.stat-note,
-.case-note,
 .section-lead {
   color: var(--muted);
 }
@@ -484,11 +482,6 @@ ol {
   margin-top: 10px;
   color: var(--muted);
   font-size: 14px;
-}
-
-.stat-note {
-  grid-column: 1 / -1;
-  font-size: 13px;
 }
 
 .timeline {
@@ -678,11 +671,6 @@ ol {
   background: var(--bg);
   text-align: center;
   font-size: 14px;
-}
-
-.case-note {
-  margin-top: 14px;
-  font-size: 13px;
 }
 
 .skill-grid {
