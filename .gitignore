@@ -3,3 +3,7 @@ dist
 .DS_Store
 *.local
 .vite
+hr-portfolio/node_modules
+hr-portfolio/dist
+hr-portfolio/.vite
+hr-portfolio/*.tsbuildinfo
